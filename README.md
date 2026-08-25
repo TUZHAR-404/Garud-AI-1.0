@@ -1,7 +1,7 @@
 # GARUD AI-1.0
 
 <p align="center">
-	<img src="https://raw.githubusercontent.com/TUZHAR-404/Garud-AI-1.0/main/garud-ai-robot.svg" alt="Garud AI robotic interface with rotating neural rings and a 3D cube" width="100%">
+	<img src="https://raw.githubusercontent.com/TUZHAR-404/Garud-AI-1.0/f14a33c7673fceaff8f87a11d6e714131d9dbe62/garud-ai-robot.svg" alt="Garud AI robotic interface with rotating neural rings and a 3D cube" width="100%">
 </p>
 
 <!--
@@ -113,8 +113,7 @@ py garud_ai.py --model path\to\a\local\model
 GARUD-AI/
 ├── garud_ai.py                     # Model loading, generation, and chat loop
 ├── requirements.txt                # Minimal runtime dependencies
-├── garud-ai-robot.svg              # Animated robot header artwork
-└── garud_ai_1.0_project_plan.pdf   # Milestone plan
+└── README.md                       # Animated robot header and project guide
 ```
 
 ## Guardrails
