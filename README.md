@@ -1,7 +1,10 @@
 # GARUD AI-1.0
 
 <p align="center">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+	<img src="https://raw.githubusercontent.com/TUZHAR-404/Garud-AI-1.0/main/assets/garud-ai-robot.svg" alt="Garud AI robotic interface with rotating neural rings and a 3D cube" width="100%">
+</p>
+
+<!--
 	<title id="title">Garud AI robotic interface</title>
 	<desc id="desc">A copper and cyan robot head with rotating neural network rings and a 3D cube.</desc>
 	<defs>
@@ -30,7 +33,7 @@
 	</g>
 	<g font-family="monospace" font-size="15" fill="#f5ad58"><text x="66" y="505">[ TERMINAL CHAT / PYTHON / TRANSFORMERS ]</text><text x="930" y="505">v1.0.0</text></g>
 </svg>
-</p>
+-->
 
 <p align="center"><strong>A local terminal copilot with a machine-room pulse.</strong><br>Qwen 2.5 · Transformers · CUDA when available · no API key</p>
 
@@ -110,6 +113,7 @@ py garud_ai.py --model path\to\a\local\model
 GARUD-AI/
 ├── garud_ai.py                     # Model loading, generation, and chat loop
 ├── requirements.txt                # Minimal runtime dependencies
+├── assets/garud-ai-robot.svg       # Animated robot header artwork
 └── garud_ai_1.0_project_plan.pdf   # Milestone plan
 ```
 
