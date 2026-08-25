@@ -25,6 +25,25 @@
   <rect width="1200" height="560" fill="url(#bg)"/>
   <rect width="1200" height="560" fill="url(#grid)"/>
   <path d="M0 430H1200M0 470H1200M160 0V560M1040 0V560" stroke="#6ad4d4" stroke-opacity=".12"/>
+  <g transform="translate(600 274)" fill="none" stroke="#79dada" stroke-width="3" opacity=".7">
+    <ellipse rx="294" ry="92" transform="rotate(-18)">
+      <animateTransform attributeName="transform" type="rotate" from="-18 0 0" to="342 0 0" dur="12s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse rx="294" ry="92" transform="rotate(72)">
+      <animateTransform attributeName="transform" type="rotate" from="72 0 0" to="432 0 0" dur="16s" repeatCount="indefinite"/>
+    </ellipse>
+    <path d="M-188-30L-238-72M-238-72L-282-38M188 30L238 72M238 72L282 38" stroke-width="2"/>
+    <g fill="#79dada" stroke="none">
+      <circle cx="-238" cy="-72" r="6"><animate attributeName="opacity" values=".3;1;.3" dur="2s" repeatCount="indefinite"/></circle>
+      <circle cx="238" cy="72" r="6"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+  <g transform="translate(1010 285)" fill="none" stroke="#f5ad58" stroke-width="4" opacity=".88">
+    <path d="M-58-42L0-72L58-42L58 28L0 62L-58 28Z"/>
+    <path d="M-58-42L0-10L58-42M0-10V62" stroke="#79dada"/>
+    <path d="M-58 28L0 62L58 28" stroke-opacity=".45"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 1010 285" to="360 1010 285" dur="18s" repeatCount="indefinite"/>
+  </g>
   <g opacity=".8" font-family="monospace" fill="#79dada" font-size="16">
     <text x="64" y="72">GARUD // LOCAL INFERENCE NODE</text>
     <text x="64" y="101" fill="#f5ad58">STATUS: ONLINE</text>
