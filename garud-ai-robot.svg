@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Garud AI robotic interface</title>
+  <desc id="desc">A copper and cyan robot head emerging from a dark technical console.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101a22"/>
+      <stop offset="1" stop-color="#202f35"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5ad58"/>
+      <stop offset="0.48" stop-color="#bc6837"/>
+      <stop offset="1" stop-color="#713a2d"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5a302c"/>
+      <stop offset="1" stop-color="#9a5133"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#183945"/>
+      <stop offset="1" stop-color="#07151c"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#6ad4d4" stroke-opacity=".1"/></pattern>
+  </defs>
+  <rect width="1200" height="560" fill="url(#bg)"/>
+  <rect width="1200" height="560" fill="url(#grid)"/>
+  <path d="M0 430H1200M0 470H1200M160 0V560M1040 0V560" stroke="#6ad4d4" stroke-opacity=".12"/>
+  <g opacity=".8" font-family="monospace" fill="#79dada" font-size="16">
+    <text x="64" y="72">GARUD // LOCAL INFERENCE NODE</text>
+    <text x="64" y="101" fill="#f5ad58">STATUS: ONLINE</text>
+    <text x="910" y="72">QWEN 2.5 / 1.5B</text>
+    <text x="910" y="101">DEVICE: AUTO</text>
+  </g>
+  <g transform="translate(600 274)">
+    <path d="M-218 148L-168-170L-96-224L96-224L168-170L218 148Z" fill="url(#side)" stroke="#f5ad58" stroke-width="5"/>
+    <path d="M-168-170L-96-224L96-224L168-170L128 148L-128 148Z" fill="url(#shell)" stroke="#ffd080" stroke-width="5"/>
+    <path d="M-124-94L-82-157H82L124-94L105 76H-105Z" fill="url(#glass)" stroke="#79dada" stroke-width="6"/>
+    <path d="M-62-148L-38-181H72L94-148" fill="none" stroke="#ffe0a3" stroke-width="7" opacity=".8"/>
+    <path d="M-103 78H103L77 128H-77Z" fill="#472b2b" stroke="#f5ad58" stroke-width="4"/>
+    <path d="M-52 101H52" stroke="#79dada" stroke-width="8" stroke-linecap="round" filter="url(#glow)"/>
+    <circle cx="-55" cy="-18" r="22" fill="#79dada" filter="url(#glow)"/>
+    <circle cx="55" cy="-18" r="22" fill="#79dada" filter="url(#glow)"/>
+    <path d="M-80 57Q0 92 80 57" fill="none" stroke="#79dada" stroke-width="5"/>
+    <path d="M-218 18L-269 48M218 18L269 48" stroke="#f5ad58" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="-278" cy="54" r="14" fill="#79dada"/><circle cx="278" cy="54" r="14" fill="#79dada"/>
+  </g>
+  <g font-family="monospace" font-size="15" fill="#f5ad58">
+    <text x="66" y="505">[ TERMINAL CHAT / PYTHON / TRANSFORMERS ]</text>
+    <text x="930" y="505">v1.0.0</text>
+  </g>
+</svg>
